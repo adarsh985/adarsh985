@@ -18,26 +18,35 @@
 
 ## About Me
 
-- **B.Tech Computer Science** undergraduate in **Mumbai, India**, building production full-stack web apps, autonomous AI/RAG agents, and cloud-native infrastructure.
-- **AI & LLM Engineering:** Hands-on with **LangGraph**, **LangChain**, **Pydantic AI**, **Model Context Protocol (FastMCP)**, and hybrid RAG pipelines (**ChromaDB, Qdrant, FAISS**).
-- **Full-Stack & Cloud:** Building scalable services with **TypeScript, React, Node.js, Express, Python, FastAPI, GraphQL**, backed by **Docker, Kubernetes, Terraform, Jenkins, and AWS CI/CD**.
-- **Open to Opportunities:** Actively looking for **Software Engineering, Full-Stack, Backend, and AI/GenAI Internships**.
+I'm a **B.Tech Computer Science** undergraduate based in **Mumbai, India**, focused on shipping end-to-end software — from responsive frontends and scalable APIs to autonomous AI agents and containerized cloud deployments.
+
+- **Builder Mindset:** I don't just write toy scripts — I architect, containerize, and deploy live applications (Vercel, Render, Docker, Kubernetes).
+- **AI & LLM Systems:** Hands-on experience building stateful multi-agent workflows (**LangGraph**, **LangChain**, **Pydantic AI**), custom **MCP Servers (FastMCP)**, and hybrid RAG pipelines (**ChromaDB, Qdrant, FAISS**).
+- **Full-Stack & DevOps:** Strong foundation across **TypeScript, React, Node.js, Python, FastAPI, GraphQL, MongoDB/PostgreSQL**, and CI/CD pipelines (**Docker, Terraform, Jenkins, AWS CodeBuild**).
+- **Looking For:** **Software Engineering, Full-Stack, Backend, or AI/GenAI Internships** where I can contribute to production codebases from day one.
 
 ---
 
-## Featured Projects
+## Top 3 Projects
 
-| Project | Stack | Highlights |
-| :--- | :--- | :--- |
-| **[GridSense (`Grid-`)](https://github.com/adarsh985/Grid-)** <br> [🔗 Live Demo](https://frontend-smoky-sigma-81.vercel.app) | `TypeScript` `React` `Python ML` `Docker` | AI-assisted low-voltage Smart Grid distribution monitoring, real-time anomaly detection, simulator, and operator triage telemetry platform. |
-| **[GlobalMedX](https://github.com/adarsh985/globalmedx)** <br> [🔗 Live Demo](https://globalmedx.vercel.app) | `JavaScript` `Docker` `K8s` `Terraform` `Jenkins` `ELK` | Enterprise global pandemic surveillance & public-health analytics platform with end-to-end DevSecOps (Vault, Kubernetes, ELK, CI/CD). |
-| **[NeuralWire AI Agent](https://github.com/adarsh985/Telegram-bot)** | `Python` `FastMCP` `LangGraph` `Gemini` `MongoDB` | Autonomous Telegram AI news intelligence agent with a custom MCP server, automated 6:00 AM digests, and stateful multi-turn memory. |
-| **[BookmarkHub Architecture](https://github.com/adarsh985/systemdesign)** | `System Design` `JavaScript` `Python` `Polyglot DB` | High-concurrency social bookmarking platform design covering sync workflows, polyglot storage strategy, caching, and fault tolerance. |
-| **[Accident Hotspot Notifier](https://github.com/adarsh985/Accident-hotspot-notifier)** | `JavaScript` `Geospatial` `DSA` `Firebase` | Real-time accident reporting, automated geospatial hotspot clustering, and emergency prioritization web application. |
-| **[Medical Lab GraphQL API](https://github.com/adarsh985/Graph-QL)** | `Python` `GraphQL` `Backend API` | Diagnostic laboratory GraphQL API managing patient records, lab test catalogs, biological samples, and reporting workflows. |
-| **[Developer Portfolio](https://github.com/adarsh985/portfoliio_ok)** <br> [🔗 Live Site](https://portfolio-phase3.vercel.app) | `React` `Vite` `JavaScript` | Personal engineering portfolio showcasing full-stack, cloud, and AI projects. |
+### 1. ⚡ [GridSense (`Grid-`)](https://github.com/adarsh985/Grid-) — AI Smart Grid Telemetry & Anomaly Detection
+> **[🔗 Live Demo](https://frontend-smoky-sigma-81.vercel.app)** • **[📂 Source Code](https://github.com/adarsh985/Grid-)**
+- **What it does:** Real-time low-voltage smart grid distribution monitoring platform with live substation telemetry simulation, automated ML anomaly detection, and an operator triage dashboard.
+- **Tech Used:** `TypeScript` `React` `Python ML Microservice` `FastAPI` `Docker Compose` `Render` `Vercel`
 
-> Explore all 35+ repositories — including **Flutter + Firebase + Cloudinary** mobile apps and **AWS CI/CD** pipelines — on my **[Repositories tab](https://github.com/adarsh985?tab=repositories)**.
+### 2. 🌍 [GlobalMedX](https://github.com/adarsh985/globalmedx) — Enterprise Pandemic Surveillance & DevSecOps Platform
+> **[🔗 Live Demo](https://globalmedx.vercel.app)** • **[📂 Source Code](https://github.com/adarsh985/globalmedx)**
+- **What it does:** International public-health surveillance and outbreak analytics platform engineered with full production-grade infrastructure, centralized logging, secrets management, and automated CI/CD.
+- **Tech Used:** `JavaScript (MERN)` `Docker` `Kubernetes` `Terraform` `Jenkins` `HashiCorp Vault` `ELK Stack` `Vercel`
+
+### 3. 🤖 [NeuralWire (`Telegram-bot`)](https://github.com/adarsh985/Telegram-bot) — Autonomous AI News & Memory Agent
+> **[📂 Source Code](https://github.com/adarsh985/Telegram-bot)**
+- **What it does:** Headless Telegram AI agent that autonomously fetches curated AI/tech intelligence via a custom MCP server, delivers scheduled 6:00 AM daily briefings, and supports stateful multi-turn follow-up Q&A.
+- **Tech Used:** `Python` `FastMCP` `LangGraph (MemorySaver)` `LangChain` `Google Gemini API` `MongoDB` `Telegram Bot API`
+
+---
+
+> 📂 Want to see more? Check out my **[System Design (BookmarkHub)](https://github.com/adarsh985/systemdesign)**, **[Medical Lab GraphQL API](https://github.com/adarsh985/Graph-QL)**, **[Accident Hotspot Notifier](https://github.com/adarsh985/Accident-hotspot-notifier)**, and **[Developer Portfolio](https://portfolio-phase3.vercel.app)** on the **[Repositories tab](https://github.com/adarsh985?tab=repositories)** (every repository includes its own detailed description & tech stack).
 
 ---
 
